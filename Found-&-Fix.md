@@ -4,9 +4,11 @@ Dependincies errors when run on Docker container
 
 # Fix
 Install dep for golang dependencies pakage management 
+
 $ brew install dep
 
 Then in your Golang root project run
+
 $ dep init
 
 
