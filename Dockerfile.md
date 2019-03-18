@@ -1,10 +1,10 @@
 # Dockerfile References: https://docs.docker.com/engine/reference/builder/
 
-# Start from golang v1.11 or use :alpine base image
-# FROM golang:1.11
+// Start from golang v1.11 or use :alpine base image
+// FROM golang:1.11
 FROM golang:alpine
 
-# Add Maintainer Info
+// Add Maintainer Info
 LABEL maintainer="Sinthorn Pradutnam <psinthorn@gmail.com>"
 
 # Set the Current Working Directory inside the container
