@@ -1,7 +1,7 @@
 # Found:
 Dependincies errors when run on Docker container
 
-[Follow link below for full information ](https://www.callicoder.com/docker-golang-image-container-example/)
+[Follow this link for full information ](https://www.callicoder.com/docker-golang-image-container-example/)
 
 # Fix
 Install dep for golang dependencies pakage management 
